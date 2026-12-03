@@ -90,35 +90,35 @@ I enjoy solving complex data challenges and building practical solutions that im
 
 ## 🚀 Featured Projects
 
-### 1. MyPC Data Migration – SQL Server to Azure
+### 1. SQL Server to Azure Data Migration
 
-Led the migration of public computer usage data from on-premises SQL Server to Azure, developing unified analytical datasets and automated ETL workflows to support enterprise reporting.
+Contributed to the migration of operational data from an on-premises SQL Server environment to Microsoft Azure, developing consolidated analytical datasets and automated data integration workflows.
 
 **Technologies:** Azure Data Factory, Azure Data Lake Storage, Azure SQL Database, SQL Server, T-SQL, Power BI
 
-### 2. LibAnswers Data Pipeline & Azure Architecture
+### 2. Automated Web Data Extraction Pipeline
 
-Developed an automated Python-based ETL pipeline to extract Tickets, Reference Analytics, and LibChat data, stage datasets locally, and load historical records into Azure Data Lake Storage.
+Developed automated Python-based extraction workflows to collect structured data from web-based platforms, stage datasets locally, and transfer historical records to cloud storage.
 
-**Technologies:** Python, Selenium, Pandas, Azure Data Lake Storage, PowerShell, Windows Task Scheduler
+**Technologies:** Python, Selenium, Azure Data Lake Storage, PowerShell, Windows Task Scheduler
 
-### 3. eResource Data Migration
+### 3. Multi-Source Data Integration
 
-Developed automated data pipelines to extract and transform electronic resource usage data from OCLC and vendor platforms, preparing structured datasets for Azure-based reporting and analytics.
+Developed automated data pipelines to extract and transform usage data from external platforms, preparing structured datasets for cloud-based reporting and analytics.
 
-**Technologies:** Python, Pandas, Parquet, Azure Data Lake Storage, Azure SQL Database, PowerShell
+**Technologies:** Python, Pandas, Parquet, Azure Data Lake Storage, Azure SQL Database
 
-### 4. IMMS Data Integration
+### 4. Operational Data Integration and Warehousing
 
-Implemented an automated data integration workflow to extract, process, and load operational data into Azure Data Lake Storage, with downstream SQL transformations supporting Enterprise Data Warehouse integration.
+Implemented automated data integration workflows to extract, process, and load operational datasets, with downstream SQL transformations supporting enterprise data warehousing.
 
-**Technologies:** Python, SQL Server, Azure Data Lake Storage, Parquet, ETL, Stored Procedures
+**Technologies:** Python, SQL Server, Azure Data Lake Storage, Parquet, SQL Stored Procedures
 
-### 5. Freshservice Data Pipeline
+### 5. REST API Data Integration Pipeline
 
-Developed an automated pipeline to extract ticket data from the Freshservice REST API, transform and validate records using Python and Pandas, and load processed datasets into Azure Data Lake Storage.
+Developed an automated pipeline to extract data from a REST API, transform and validate records using Python and Pandas, and load processed datasets into Azure Data Lake Storage.
 
-**Technologies:** Python, REST API, Pandas, Azure Data Lake Storage, AzCopy, Windows Task Scheduler
+**Technologies:** Python, REST APIs, Pandas, Azure Data Lake Storage, AzCopy, Windows Task Scheduler
 
 ## 💼 Professional Background
 
